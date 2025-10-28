@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* App-wide base using Tailwind utilities */
+body {
+  @apply min-h-screen bg-gray-50 text-gray-900 antialiased;
+}
